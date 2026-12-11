@@ -1,0 +1,15 @@
+# Fichiers audio et caches (volumineux, non versionnés)
+base/*
+negatifs/*
+micro/*
+bruit/*
+!base/.gitkeep
+!negatifs/.gitkeep
+!micro/.gitkeep
+!bruit/.gitkeep
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.mp4
+resultats/signaux.mat

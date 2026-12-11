@@ -1,0 +1,24 @@
+
+  N     Tw (ms)   Df (Hz)   trames/s (H = N/2)
+  256       32      40.6     62.50
+  512       64      20.3     31.25
+ 1024      128      10.2     15.62
+ 2048      256       5.1      7.81
+ecart-type moyen (sur le temps) de D entre 400 et 3000 Hz : 0.1 dB
+voisinage dm= 1 dk= 1 : rho = 380.0 pics/s, p = 0.72, rho*p^2 = 196.5
+voisinage dm= 2 dk= 2 : rho = 194.0 pics/s, p = 0.58, rho*p^2 =  65.5
+voisinage dm= 3 dk= 3 : rho = 107.5 pics/s, p = 0.54, rho*p^2 =  31.8
+voisinage dm= 3 dk= 5 : rho =  72.4 pics/s, p = 0.52, rho*p^2 =  19.4
+voisinage dm= 5 dk= 5 : rho =  49.3 pics/s, p = 0.51, rho*p^2 =  13.0
+voisinage dm= 8 dk= 8 : rho =  22.3 pics/s, p = 0.59, rho*p^2 =   7.7
+voisinage dm=12 dk=12 : rho =  11.5 pics/s, p = 0.59, rho*p^2 =   4.0
+p (bruit 10 dB) = 0.69 ; p (MP3 64k) = 0.94
+1 pic : 240 cles, 0.69 retrouvees -> 167 correctes
+1 paire : 2400 cles, 0.48 retrouvees -> 1155 correctes
+
+gamma   M          parasites attendus   TBD (RSB=0 dB)
+  1     7895070          133.9          0.98 (bon morceau en tete)
+  2     1981470          533.6          0.99 (bon morceau en tete)
+  4      499230         2118.0          0.97 (bon morceau en tete)
+  8      126750         8342.1          0.96 (bon morceau en tete)
+>> 
